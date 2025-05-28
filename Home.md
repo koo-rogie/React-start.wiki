@@ -18,14 +18,14 @@
 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 
 | 25 | 26 | [27](https://github.com/koo-rogie/React-start/wiki/2025-05-27) | [28](https://github.com/koo-rogie/React-start/wiki/2025-05-28) | [29](https://github.com/koo-rogie/React-start/wiki/2025-05-29) | [30](https://github.com/koo-rogie/React-start/wiki/2025-05-30) | 31 | 
 
-### 6월
+### 6월 (휴강일 2일, 6일, 20일, 27일)
 
 | 일 | 월 | 화 | 수 | 목 | 금 | 토 |
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| 1 | [02](https://github.com/koo-rogie/React-start/wiki/) | [03](https://github.com/koo-rogie/React-start/wiki/) | [04](https://github.com/koo-rogie/React-start/wiki/) | [05](https://github.com/koo-rogie/React-start/wiki/) | [06](https://github.com/koo-rogie/React-start/wiki/) | 7 |
+| 1 | 02| [03](https://github.com/koo-rogie/React-start/wiki/) | [04](https://github.com/koo-rogie/React-start/wiki/) | [05](https://github.com/koo-rogie/React-start/wiki/) | 06 | 7 |
 | 8 | [09](https://github.com/koo-rogie/React-start/wiki/) | [10](https://github.com/koo-rogie/React-start/wiki/) | [11](https://github.com/koo-rogie/React-start/wiki/) | [12](https://github.com/koo-rogie/React-start/wiki/) | [13](https://github.com/koo-rogie/React-start/wiki/) | 14 |
-| 15 | [16](https://github.com/koo-rogie/React-start/wiki/) | [17](https://github.com/koo-rogie/React-start/wiki/) | [18](https://github.com/koo-rogie/React-start/wiki/) | [19](https://github.com/koo-rogie/React-start/wiki/) | [20](https://github.com/koo-rogie/React-start/wiki/) | 21 |
-| 22 | [23](https://github.com/koo-rogie/React-start/wiki/) | [24](https://github.com/koo-rogie/React-start/wiki/) | [25](https://github.com/koo-rogie/React-start/wiki/) | [26](https://github.com/koo-rogie/React-start/wiki/) | [27](https://github.com/koo-rogie/React-start/wiki/) | 28 |
+| 15 | [16](https://github.com/koo-rogie/React-start/wiki/) | [17](https://github.com/koo-rogie/React-start/wiki/) | [18](https://github.com/koo-rogie/React-start/wiki/) | [19](https://github.com/koo-rogie/React-start/wiki/) | 20 | 21 |
+| 22 | [23](https://github.com/koo-rogie/React-start/wiki/) | [24](https://github.com/koo-rogie/React-start/wiki/) | [25](https://github.com/koo-rogie/React-start/wiki/) | [26](https://github.com/koo-rogie/React-start/wiki/) | 27 | 28 |
 | 29 | [30](https://github.com/koo-rogie/React-start/wiki/) |   |   |   |   |  
 
 ### 7월
