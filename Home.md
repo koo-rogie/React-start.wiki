@@ -16,7 +16,7 @@
 | 04 | 05 | 06 | 07 | 08 | 09 | 10 | 
 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 
 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 
-| 25 | 26 | [27](https://github.com/koo-rogie/React-start/wiki/2025-05-27) | [28](https://github.com/koo-rogie/React-start/wiki/2025-05-28) | [29](https://github.com/koo-rogie/React-start/wiki/2025-05-29) | [30](https://github.com/koo-rogie/React-start/wiki/2025-05-30) | 31 | 
+| 25 | 26 | [27](https://github.com/koo-rogie/React-start/wiki/2025-05-27) | [28](https://github.com/koo-rogie/React-start/wiki/2025-05-28) | [29](https://github.com/koo-rogie/React-start/wiki/2025.05.29) | [30](https://github.com/koo-rogie/React-start/wiki/2025.05.30) | 31 | 
 
 ### 6월 (휴강일 3일, 6일, 20일, 27일)
 
