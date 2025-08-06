@@ -13,8 +13,8 @@
 
 <div align="center">
 
-| No  | 기능명                   | 간략 설명                                                  | 우선순위                                                     |
-| :-: | ------------------------ | ---------------------------------------------------------- | :-----------------------------------------------------------: |
+| No  | 기능명                   | 간략 설명                                                  |                            우선순위                             |
+| :-: | ------------------------ | ---------------------------------------------------------- | :-------------------------------------------------------------: |
 |  1  | 상품 조회                | 상품을 리스트로 조회                                       | ![0순위](https://img.shields.io/badge/0%EC%88%9C%EC%9C%84-blue) |
 |  2  | 상품 내역 조회           | 상품 이름과 가격, 세일 정보와 찜 여부를 확인할 수 있어야함 | ![0순위](https://img.shields.io/badge/0%EC%88%9C%EC%9C%84-blue) |
 |  3  | 상품 상세 조회           | 상품 이미지, 디테일, 리뷰, Q&A 정보를 조회                 | ![0순위](https://img.shields.io/badge/0%EC%88%9C%EC%9C%84-blue) |
@@ -22,7 +22,6 @@
 |  5  | 구매한 상품의 리뷰 조회  | 상품의 리뷰를 조회함                                       | ![0순위](https://img.shields.io/badge/0%EC%88%9C%EC%9C%84-blue) |
 |  6  | 찜 추가/삭제 (Like 기능) | 관심 상품을 찜 목록에 추가/삭제 및 조회                    | ![0순위](https://img.shields.io/badge/0%EC%88%9C%EC%9C%84-blue) |
 |  7  | 찜 조회                  | 찜 목록을 조회할 수 있는 페이지                            | ![0순위](https://img.shields.io/badge/0%EC%88%9C%EC%9C%84-blue) |
-
 
 </div>
 
@@ -110,13 +109,15 @@
 
 - **API 목록**
   | 페이지 | 기능 | 메서드 | 엔드포인트 |
-  | ---------------- | -------------- | :---------: | -------------------------------- |
+  | ---------------- | ---------------------------------- | :---------: | -------------------------------- |
   | 메인 페이지 | 상품 조회 | ![GET](https://img.shields.io/badge/GET-blue) | `/api/products?custom=${customQuery}` |
   | 상품 상세 페이지 | 상품 상세 조회 | ![GET](https://img.shields.io/badge/GET-blue) | `/api/products/{id}` |
-  | 상품 상세 페이지 | 리뷰 조회 | ![GET](https://img.shields.io/badge/GET-blue) | `/api/products/{id}/reviews` |
-  | 상품 상세 페이지 | Q&A 조회 | ![GET](https://img.shields.io/badge/GET-blue) | `/api/products/{id}/qna` |
-  | 상품 상세 페이지 | 찜 추가 | ![POST](https://img.shields.io/badge/POST-green) | `/api/likes` |
-  | 상품 상세 페이지 | 찜 삭제 | ![DELETE](https://img.shields.io/badge/DELETE-red) | `/api/likes/{id}` |
+  | 상품 상세 페이지 | 리뷰 조회 | ![GET](https://img.shields.io/badge/GET-blue) | `/api/replies/products/${_id}` |
+  | 상품 상세 페이지 | Q&A 조회 | ![GET](https://img.shields.io/badge/GET-blue) | `/api/posts?type=qna` |
+  | 상품 상세 페이지 | 찜 한 건 조회 | ![GET](https://img.shields.io/badge/GET-blue) | `/api/bookmarks/product/${id}` |
+  | 찜 페이지 | 찜 조회 | ![GET](https://img.shields.io/badge/GET-blue) | `/api/bookmarks/product` |
+  | 메인 페이지, 상품 상세 페이지, 찜 페이지, 검색 페이지 | 찜 추가 | ![POST](https://img.shields.io/badge/POST-green) | `/api/bookmarks/product` |
+  | 메인 페이지, 상품 상세 페이지, 찜 페이지, 검색 페이지 | 찜 삭제 | ![DELETE](https://img.shields.io/badge/DELETE-red) | `/api/bookmarks/${id}` |
 
 - **외부 연동**
   - Kakao SDK (공유 기능)
